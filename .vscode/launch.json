@@ -1,0 +1,31 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ManagmentserviceApplication",
+            "request": "launch",
+            "mainClass": "Smart_gateway.managment.ManagmentserviceApplication",
+            "projectName": "Smart-gateway-managmentservice"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-SmartGatewayserviceApplication<Smart-gateway-smart-gatewayservice>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "Smart_gateway.smart.gatewayservice.SmartGatewayserviceApplication",
+            "projectName": "Smart-gateway-smart-gatewayservice",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-AnalyticsServiceApplication<Smart-gateway-analytics-service>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "Smart_gateway.analytics_service.AnalyticsServiceApplication",
+            "projectName": "Smart-gateway-analytics-service",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

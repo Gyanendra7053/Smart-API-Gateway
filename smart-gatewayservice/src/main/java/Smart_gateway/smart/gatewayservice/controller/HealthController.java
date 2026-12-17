@@ -16,7 +16,8 @@ public class HealthController {
     private String serviceDescription;
 
     public HealthController(@Value("${info.app.name}") String serviceName,
-            @Value("${info.app.description}") String seviceDescription) {
+            @Value("${info.app.description}") String serviceDescription) 
+            {
 
         this.serviceName = serviceName;
         this.serviceDescription = serviceDescription;
